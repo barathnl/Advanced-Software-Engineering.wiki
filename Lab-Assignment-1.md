@@ -11,7 +11,7 @@ A user can create an account and add friends using their mobile number or email 
 
 **Answer :** 
 
-[Class Diagram Link](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/blob/master/Lab%201/Documentation/UML_ClassDiagram_ChatApplication.JPG)
+[Click here - Class Diagram Link](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/blob/master/Lab%201/Documentation/UML_ClassDiagram_ChatApplication.JPG)
 
 ![](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/blob/master/Lab%201/Documentation/UML_ClassDiagram_ChatApplication.JPG)
 
@@ -21,9 +21,9 @@ Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 
 **Answer :** 
 
-[Link To Board](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/pulls#boards?repos=66814769)
+[Click here - Link To Board](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/pulls#boards?repos=66814769)
 
-[Link to Burndown Chart](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/graphs/contributors#burndown)
+[Click here - Link to Burndown Chart](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/graphs/contributors#burndown)
 
 **Question 3 :** Create Wiki page. 
 
@@ -31,7 +31,7 @@ Create a wiki page for your lab assignment through Github.
 
 **Answer :** 
 
-[Link to Wiki](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/wiki)
+[Click here - Link to Wiki](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/wiki)
 
 **Question 4 :**Create GitHub Account. 
 
@@ -42,4 +42,4 @@ Put the screenshots of class diagram and analytics graph under documentation dir
 
 **Answer :**
 
-[Link to Answer](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/tree/master/Lab%201)
+[Click here - Link to Answer](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/tree/master/Lab%201)
