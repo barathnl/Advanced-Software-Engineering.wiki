@@ -22,3 +22,13 @@ Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 **Answer :** 
 
 [Link To Board](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/pulls#boards?repos=66814769)
+
+[Link to Burndown Chart](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/graphs/contributors#burndown)
+
+**Question 1 :** Create Wiki page. 
+
+Create a wiki page for your lab assignment through Github.
+
+**Answer :** 
+
+[Link to Wiki](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/wiki)
