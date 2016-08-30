@@ -25,10 +25,21 @@ Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 
 [Link to Burndown Chart](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/graphs/contributors#burndown)
 
-**Question 1 :** Create Wiki page. 
+**Question 3 :** Create Wiki page. 
 
 Create a wiki page for your lab assignment through Github.
 
 **Answer :** 
 
 [Link to Wiki](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/wiki)
+
+**Question 4 :**Create GitHub Account. 
+
+Create a repository in remote Github. Clone it to local machine.
+
+Create 2 (Source and Documentation) directories in local github.
+Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.
+
+**Answer :**
+
+[Link to Answer](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/tree/master/Lab%201)
