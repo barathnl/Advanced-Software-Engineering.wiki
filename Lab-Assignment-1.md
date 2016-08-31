@@ -42,4 +42,6 @@ Put the screenshots of class diagram and analytics graph under documentation dir
 
 **Answer :**
 
-[Click here - Link to Answer](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/tree/master/Lab%201)
+[Click here - Screenshots of Git command userd for this question in PDF file](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/blob/master/Lab%201/Documentation/Answer%204.pdf)
+
+[Click here - Link to Source and Documentation directory](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/tree/master/Lab%201)
