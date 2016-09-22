@@ -8,3 +8,6 @@ Please find respective Lab assignment in nearby links
 
 **Lab 3 Assignment :** [Click here to Lab 3 Assignment](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/wiki/Lab-Assignment-3)
 
+**Lab 4 Assignment :**
+[Click here to Lab 4 Assignment ](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/wiki/Lab-Assignment-4)
+
