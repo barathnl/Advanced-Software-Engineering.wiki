@@ -13,3 +13,6 @@ Please find respective Lab assignment in nearby links
 
 **Lab 5 Assignment :**
 [Click here to Lab 5 Assignment](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/wiki/Lab-Assignment-5)
+
+**Lab 6 Assignment :**
+[Click here to Lab 6 Assignment](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/wiki/Lab-Assignment-6)
