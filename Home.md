@@ -22,3 +22,6 @@ Please find respective Lab assignment in nearby links
 
 **Lab 8 Assignment :**
 [Click here to Lab 8 Assignment](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/wiki/Lab-Assignment-8)
+
+**Lab 9 Assignment :**
+[Click here to Lab 9 Assignment](https://github.com/barathnl/CS5551_ASE_LabAssignments_by_Barath/wiki/Lab-Assignment-9)
